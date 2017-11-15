@@ -1,7 +1,9 @@
-# Welcome to the datapage-framework wiki!
+# The datapage-framework
 
-### The datapage framework is a collection of scripts, styles, plugins, and manipulations (dependencies) of the csrCloud datapages. This wiki contains documentation of specified how-to's.
+## Styles and jquery manipulations of datapages.
 
-### Please use this wiki to specify any necessary documentation of code inserts, plugins or other datapage manipulations.
+### This wiki contains the collection of readme-files for each of the folders and subfolders of the repository explaining the how-to's of the components.
+
+### This wiki should not contain any further element, so if you read the readme-files you do not also need to read this wiki.
 
 In case of questions, please ask @olivernorman
